@@ -39,4 +39,4 @@ const user = {
 const userJson = JSON.stringify(user)
 
 const userJsonToJS = JSON.parse(userJson)
-console.log(user)
+console.log(userJsonToJS)
